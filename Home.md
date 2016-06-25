@@ -1,19 +1,19 @@
 Welcome to the LimboCitizen wiki!
 
-LimboCitizen is an Interactive Video installation. The user can navigate through multiple rooms. The story unfolds when the user scans strategically placed rfid readers.
+LimboCitizen is an Interactive Video installation. Users can navigate through multiple rooms. The story unfolds as the user scans strategically placed RFID readers. 
 
 ## Hardware:
-- A main laptop running Nodejs
-- Multiple Raspberry pi's running Debian Jesse. Each connected to 1 headphone connected via bluetooth.
-- ESP8266 connected to rfid readers.
+- ESP8266 connected to RFID readers.
+- A main laptop (could also be a raspberry pi) running Nodejs
+- Multiple Raspberry pi's running Nodejs. Each connected to their own headphone via bluetooth.
 - One dedicated router to run an small private WIFI network.
-- arduino connected to one of the Raspberry pi's to control 220V power outlets with relays.
+- Arduino controlling relays to switch 220V power outlets. (Connected to a raspberry pi to handle the communication)
 
 ## Code:
 Most of the code is written in Nodejs and Arduino
 
 ## How it works
-All the components are connected through WIFI. The RFID readers connected to the ESP modules are listeniing for scans. Once the User scans (using a card to one of the storylines) one of the readers it will send a package containing 5 bytes via UDP.
+All the components are connected through WIFI. The RFID readers connected to the ESP modules are listening for scans. Once the User scans (using a card to one of the storylines) one of the readers it will send a package containing 5 bytes via UDP.
 
 The package contains the unique key of the card which was used to scan the reader, the unique id of the scanned reader.
 
